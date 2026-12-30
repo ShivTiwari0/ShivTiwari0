@@ -1,6 +1,6 @@
 # Hi, I'm Shivansh Tiwari 👋
 
-**Applied ML Engineer | Speech AI · Computer Vision · ML Systems**
+**Applied AI & ML Engineer | Speech AI · Computer Vision · ML Systems**
 
 I'm an AI/ML intern at Dextora and an M.Sc. Data Science & AI student at BITS Pilani Digital. I bring hands-on ML engineering experience together with two years of software development experience.
 
